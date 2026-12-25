@@ -21,7 +21,7 @@ jobs:
       - name: Unpack site
         run: |
           mkdir -p _site
-          tar -xzf site.tar.gz -C _site
+          tar -xzf simogsm-site.tar.gz -C _site
           test -f _site/index.html
           ls _site | head -20
       - uses: actions/configure-pages@v5
